@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"name": "ai_hackathon",
+			"path": "../../../Projects/ai_hackathon"
+		},
+		{
+			"name": ".cursor",
+			"path": "."
+		},
+		{
+			"name": ".documentation",
+			"path": "../.documentation"
+		}
+	],
+	"settings": {}
+}
